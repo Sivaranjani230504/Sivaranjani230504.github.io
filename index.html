@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sivaranjani M — Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">SM<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <span class="badge fade-up delay-1">🚀 Open to Opportunities</span>
+      <h1 class="hero-name fade-up delay-2">Hi, I'm <span class="accent">Sivaranjani M</span></h1>
+      <p class="hero-role fade-up delay-3">Full Stack Developer <span class="sep">|</span> AI &amp; Cloud Enthusiast</p>
+      <p class="hero-tagline fade-up delay-4">Building real-world web applications using modern technologies and intelligent systems.</p>
+      <div class="hero-actions fade-up delay-5">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        <a href="resume.pdf" download class="btn btn-ghost"><i class="fa fa-download"></i> Resume</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap fade-up delay-3">
+      <div class="hero-image-round"></div>
+      <img src="profile.jpg" alt="Sivaranjani M" class="hero-image" onerror="this.style.display='none'; this.parentNode.querySelector('.avatar-placeholder').style.display='flex'"/>
+      <div class="avatar-placeholder" style="display:none">
+        <span>SM</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>I am an <strong>MCA student</strong> and aspiring Full Stack Developer with strong skills in HTML, CSS, JavaScript, Python, Flask, and MySQL. I have a <strong>strong interest in Artificial Intelligence and Cloud Computing</strong>, and I am <strong>currently learning UI/UX design</strong> to build intuitive and meaningful applications.</p>
+          <p>I believe in writing clean code, building intuitive experiences, and continuously learning what's next in tech.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">2</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">92.98%</span>
+              <span class="stat-label">AI Model Accuracy</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Tech Stacks</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-info fade-up delay-2">
+          <div class="info-card">
+            <div class="info-item"><i class="fa fa-map-marker-alt"></i><span>Pondicherry, India</span></div>
+            <div class="info-item"><i class="fa fa-envelope"></i><span>ranjanisiva2305@gmail.com</span></div>
+            <div class="info-item"><i class="fa fa-phone"></i><span>+91 9488848653</span></div>
+            <div class="info-item"><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/sivaranjani-m-b570442b7" target="_blank">LinkedIn Profile</a></div>
+            <div class="info-item"><i class="fab fa-github"></i><a href="https://github.com/Sivaranjani230504" target="_blank">GitHub Profile</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-label">Academic Path</div>
+      <h2 class="section-title">Education</h2>
+      <div class="education-grid">
+
+        <div class="education-card-flip fade-up">
+          <div class="flip-card-inner">
+            <div class="flip-card-front project-card">
+              <div class="project-body">
+                <div class="project-tags">
+                  <span>Full Time</span><span>Current</span>
+                </div>
+                <h3>Master of Computer Applications (MCA)</h3>
+                <p class="project-sub">2024 – 2026</p>
+                <p class="project-desc">Christ College of Engineering and Technology</p>
+                <div class="project-highlights">
+                  <div class="highlight"><i class="fa fa-graduation-cap"></i> CGPA: 8.52</div>
+                </div>
+                <div class="flip-hint"><i class="fa fa-sync"></i> Hover to see coursework</div>
+              </div>
+            </div>
+            <div class="flip-card-back project-card">
+              <div class="project-body">
+                <h3>Relevant Coursework</h3>
+                <ul class="coursework-list">
+                  <li>Cloud Computing & Virtualization</li>
+                  <li>Artificial Intelligence & ML</li>
+                  <li>Deep Learning (CNNs)</li>
+                  <li>Advanced Database Systems</li>
+                  <li>Web Application Development</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="education-card-flip fade-up delay-2">
+          <div class="flip-card-inner">
+            <div class="flip-card-front project-card">
+              <div class="project-body">
+                <div class="project-tags">
+                  <span>Full Time</span><span>Completed</span>
+                </div>
+                <h3>B.Sc Computer Science</h3>
+                <p class="project-sub">2021 – 2024</p>
+                <p class="project-desc">Idhaya College of Arts and Science for Women</p>
+                <div class="project-highlights">
+                  <div class="highlight"><i class="fa fa-graduation-cap"></i> CGPA: 7.02</div>
+                </div>
+                <div class="flip-hint"><i class="fa fa-sync"></i> Hover to see coursework</div>
+              </div>
+            </div>
+            <div class="flip-card-back project-card">
+              <div class="project-body">
+                <h3>Relevant Coursework</h3>
+                <ul class="coursework-list">
+                  <li>Data Structures & Algorithms</li>
+                  <li>Operating Systems</li>
+                  <li>Object Oriented Programming</li>
+                  <li>Computer Networks</li>
+                  <li>Software Engineering</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-label">Capabilities</div>
+      <h2 class="section-title">Skills &amp; Technologies</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card fade-up">
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-1">
+          <div class="skill-icon"><i class="fa fa-pen-nib"></i></div>
+          <h3>UI/UX</h3>
+          <div class="skill-tags">
+            <span>Figma</span><span>Prototyping</span><span>Wireframing</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-2">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-3">
+          <div class="skill-icon"><i class="fa fa-database"></i></div>
+          <h3>Database</h3>
+          <div class="skill-tags">
+            <span>SQL</span><span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-4">
+          <div class="skill-icon"><i class="fa fa-cloud"></i></div>
+          <h3>Cloud</h3>
+          <div class="skill-tags">
+            <span>Supabase</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-5">
+          <div class="skill-icon"><i class="fa fa-brain"></i></div>
+          <h3>AI / ML</h3>
+          <div class="skill-tags">
+            <span>CNN</span><span>Grad-CAM</span>
+          </div>
+        </div>
+
+        <div class="skill-card fade-up delay-6">
+          <div class="skill-icon"><i class="fab fa-github"></i></div>
+          <h3>Tools</h3>
+          <div class="skill-tags">
+            <span>GitHub</span><span>VS Code</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-label">Work</div>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card fade-up">
+          <div class="project-number">01</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span>CNN</span><span>Grad-CAM</span><span>AI</span><span>Python</span>
+            </div>
+            <h3>Fake Vision</h3>
+            <p class="project-sub">AI-Generated Image Detection</p>
+            <p class="project-desc">A CNN-based deep learning model that detects AI-generated images with <strong>92.98% accuracy</strong>, incorporating Grad-CAM for visual explainability of model decisions.</p>
+            <div class="project-highlights">
+              <div class="highlight"><i class="fa fa-check-circle"></i> 92.98% classification accuracy</div>
+              <div class="highlight"><i class="fa fa-check-circle"></i> Explainable AI with Grad-CAM heatmaps</div>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Sivaranjani230504/FAKE-VISION-IDENTIFYING-AI--GENERATED-IMAGES-WITH-EXPLAINABLE-CNN-MODELS" target="_blank" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+        </div>
+
+        <div class="project-card fade-up delay-2">
+          <div class="project-number">02</div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span>Flask</span><span>Supabase</span><span>PostgreSQL</span><span>Cloud</span>
+            </div>
+            <h3>Blood Management System</h3>
+            <p class="project-sub">Cloud-Based Full Stack Application</p>
+            <p class="project-desc">A full stack web application for managing blood donations and emergency requests. Built with Flask and Supabase for real-time donor coordination and cloud-based data management.</p>
+            <div class="project-highlights">
+              <div class="highlight"><i class="fa fa-check-circle"></i> Real-time donor management</div>
+              <div class="highlight"><i class="fa fa-check-circle"></i> Emergency request handling</div>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/Sivaranjani230504/cloud-based-blood-management-system" target="_blank" class="btn btn-outline btn-sm"><i class="fab fa-github"></i> View on GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-label">Let's Talk</div>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-intro fade-up">I'm currently open to full-time roles, internships, and collaborations. Feel free to reach out!</p>
+      <div class="contact-grid">
+        <a href="mailto:ranjanisiva2305@gmail.com" class="contact-card fade-up">
+          <div class="contact-icon"><i class="fa fa-envelope"></i></div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">ranjanisiva2305@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+919488848653" class="contact-card fade-up delay-1">
+          <div class="contact-icon"><i class="fa fa-phone"></i></div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 9488848653</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/sivaranjani-m-b570442b7" target="_blank" class="contact-card fade-up delay-2">
+          <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">sivaranjani-m</div>
+          </div>
+        </a>
+        <a href="https://github.com/Sivaranjani230504" target="_blank" class="contact-card fade-up delay-3">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <div>
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">Sivaranjani230504</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-wrap fade-up delay-4">
+        <form id="contact-form" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-form">Send Message</button>
+        </form>
+        <div id="form-success" class="form-success" style="display: none;">
+          <i class="fa fa-check-circle"></i>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. I'll get back to you shortly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2025 Sivaranjani M</span>
+      <span class="footer-sep">·</span>
+      <span>Built with <span class="accent">♥</span> from Pondicherry</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
